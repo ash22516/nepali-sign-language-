@@ -99,6 +99,6 @@ This project detects **static Nepali sign language alphabets (Ka–Gyan)** and *
 ## 👥 Team Members
 
 * **Ashim Pokharel** – Literature review, documentation, system design, coding
-* **Jyoti Dangal** – Feature analysis, objectives, ER diagram, architecture, testing( Project Leader)
+* **Jyoti Dangal** – Feature analysis, objectives, ER diagram, architecture, testing
 * **Renu Singh** – Problem analysis, DFD, GUI design, integration testing
 
